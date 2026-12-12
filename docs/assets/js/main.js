@@ -19,7 +19,7 @@
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const observer = new IntersectionObserver((entries, obs) => entries.forEach(entry => {
       if (entry.isIntersecting) { entry.target.classList.add("is-visible"); obs.unobserve(entry.target); }
-    }), {threshold: .12});
+    }), { threshold: .12 });
     items.forEach(item => observer.observe(item));
   } else items.forEach(item => item.classList.add("is-visible"));
 })();
